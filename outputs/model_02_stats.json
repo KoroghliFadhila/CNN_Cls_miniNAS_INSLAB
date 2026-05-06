@@ -1,0 +1,81 @@
+{
+  "model_id": "model_02",
+  "architecture": {
+    "input_shape": [
+      1,
+      28,
+      28
+    ],
+    "hidden_layers": [
+      {
+        "type": "Conv2d",
+        "filters": 3,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "strides": [
+          1,
+          1
+        ],
+        "padding": 0
+      },
+      {
+        "type": "Dropout",
+        "rate": 0.1
+      },
+      {
+        "type": "ReLU"
+      },
+      {
+        "type": "MaxPool2d",
+        "pool_size": [
+          2,
+          2
+        ],
+        "strides": [
+          2,
+          2
+        ],
+        "padding": 0
+      },
+      {
+        "type": "Dropout",
+        "rate": 0.1
+      },
+      {
+        "type": "Conv2d",
+        "filters": 3,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "strides": [
+          1,
+          1
+        ],
+        "padding": 0
+      },
+      {
+        "type": "Conv2d",
+        "filters": 3,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "strides": [
+          1,
+          1
+        ],
+        "padding": 0
+      }
+    ],
+    "mlp_units": 0,
+    "output_units": 10,
+    "output_activation": "none"
+  },
+  "metrics": {
+    "acc_val": 0.098,
+    "runtime": 285.2385334968567
+  }
+}

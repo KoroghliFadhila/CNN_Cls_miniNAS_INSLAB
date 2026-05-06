@@ -1,0 +1,6 @@
+Model: model_01 | acc_val: 0.1135 | runtime: 324.12s
+Model: model_02 | acc_val: 0.0980 | runtime: 285.24s
+Model: model_03 | acc_val: 0.9124 | runtime: 301.09s
+Model: model_04 | acc_val: 0.1028 | runtime: 312.45s
+
+WINNER: model_03 with acc_val=0.9124
