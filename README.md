@@ -8,9 +8,7 @@ A mini Neural Architecture Search (NAS) framework for CNN-based image classifica
 CNN_CLS_MININAS/
 ├── configs/
 │   └── config_test.yaml       # NAS configuration file
-├── data/
-│   ├── mnist_train.csv        # MNIST training set
-│   └── mnist_test.csv         # MNIST test set
+├── data/                      # Place dataset files here (not tracked by Git)
 ├── outputs/                   # Generated at runtime
 ├── nas_framework/
 │   ├── __init__.py
@@ -51,8 +49,8 @@ After running, the `outputs/` folder will contain:
 - `accuracies.txt` — summary of all models with the winner highlighted
 - `model_XX_loss.png` — loss curve per model
 - `model_XX_stats.json` — architecture and metrics per model
-- `model_01_arch.py` — auto-generated code for the winning architecture
-- `model_01_full_model.pth` — saved weights of the best model
+- `model_XX_arch.py` — auto-generated code for the winning architecture
+- `model_XX_full_model.pth` — saved weights of the best model
 
 ## Requirements
 
@@ -62,4 +60,18 @@ pip install -r requirements.txt
 
 ## Dataset
 
-MNIST dataset in CSV format. Place `mnist_train.csv` and `mnist_test.csv` in the `data/` folder.
+The MNIST dataset (CSV format) is **not included** in this repository due to file size constraints.
+
+Download it from Kaggle: https://www.kaggle.com/datasets/oddrationale/mnist-in-csv
+
+Once downloaded, place the files as follows:
+
+```
+data/
+├── mnist_train.csv
+└── mnist_test.csv
+```
+
+## Authors
+
+Developed at **ESI Algiers** as part of the SID Multidisciplinary Project — Workshop 02.
